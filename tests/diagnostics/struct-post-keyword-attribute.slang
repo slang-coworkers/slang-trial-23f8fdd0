@@ -6,7 +6,8 @@
 // modifier list before `struct` (e.g. `[raypayload] struct P { ... }`).
 
     struct [raypayload] InvalidPayload
-    //CHECK:   ^ unexpected '[', expected '{'
+//CHECK:   ^ unexpected token
+//CHECK:   ^ unexpected '[', expected '{'
     {
         float4 color : read(caller, anyhit) : write(caller);
     };
